@@ -1,0 +1,7 @@
+name = "oauth-demo"
+main = "src/worker.js"
+compatibility_date = "2024-11-01"
+
+[vars]
+CLIENT_ID = "app_9241ae934260"
+AUTH_BASE = "https://auth.w60.net"
